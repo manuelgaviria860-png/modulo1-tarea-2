@@ -1,0 +1,1 @@
+Porque la terminal permite navegar, organizar archivos y ejecutar herramientas de desarrollo de forma rápida y eficiente, facilitando la gestión del proyecto y el trabajo con herramientas como Git.
